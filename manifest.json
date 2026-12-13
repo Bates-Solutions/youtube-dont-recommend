@@ -3,6 +3,7 @@
   "name": "YouTube: Don't Recommend Channel",
   "version": "1.1.0",
   "description": "Tell YouTube \"Don't recommend channel\" while you watch: one click or Shift+B on the watch page sends YouTube's own signal.",
+  "homepage_url": "https://mbates.net/projects/youtube-dont-recommend",
   "permissions": [
     "storage"
   ],
