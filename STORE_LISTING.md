@@ -1,5 +1,7 @@
 # Chrome Web Store listing: copy & answers
 
+Published: https://chromewebstore.google.com/detail/youtube-dont-recommend-ch/pdakmfjeikncgoefpdheaenjejckocke. Kept as the record of what was submitted; update it alongside the listing.
+
 Paste these into the Developer Dashboard fields. Edit to taste.
 
 ## Name (max 45 chars)

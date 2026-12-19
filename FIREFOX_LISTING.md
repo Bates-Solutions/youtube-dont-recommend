@@ -1,5 +1,7 @@
 # Firefox Add-ons listing: copy & answers
 
+Published: https://addons.mozilla.org/firefox/addon/youtube-don-t-recommend/. Kept as the record of what was submitted; update it alongside the listing.
+
 Paste these into the Firefox Add-ons Developer Hub (https://addons.mozilla.org/developers/) when you
 submit a new add-on. Edit to taste. The Chrome Web Store copy is in [STORE_LISTING.md](STORE_LISTING.md).
 
