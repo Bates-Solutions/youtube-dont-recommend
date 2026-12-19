@@ -10,6 +10,8 @@
 A Chrome and Firefox extension that tells YouTube to stop recommending a channel while you watch
 one of its videos.
 
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/pdakmfjeikncgoefpdheaenjejckocke?label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/youtube-dont-recommend-ch/pdakmfjeikncgoefpdheaenjejckocke)
+[![Firefox Add-ons](https://img.shields.io/amo/v/youtube-don-t-recommend?label=Firefox%20Add-ons)](https://addons.mozilla.org/firefox/addon/youtube-don-t-recommend/)
 [![License: MIT](https://img.shields.io/github/license/Bates-Solutions/youtube-dont-recommend)](LICENSE)
 
 ![The Don't recommend button next to Subscribe on a YouTube watch page](screenshots/1-watch-page.png)
@@ -39,8 +41,12 @@ What it does and doesn't do:
 
 ## Install
 
-It isn't in the Chrome Web Store or on Firefox Add-ons yet. To install it from source in Chrome,
-Brave, Edge or Vivaldi:
+- **Chrome, Brave, Edge, Vivaldi:** [Chrome Web Store](https://chromewebstore.google.com/detail/youtube-dont-recommend-ch/pdakmfjeikncgoefpdheaenjejckocke)
+- **Firefox desktop (140 or later):** [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/youtube-don-t-recommend/)
+
+### From source
+
+To install it from source in Chrome, Brave, Edge or Vivaldi:
 
 1. Open `chrome://extensions` (or `brave://extensions`, `edge://extensions`).
 2. Turn on **Developer mode** (top right).
@@ -56,10 +62,8 @@ In Firefox:
 2. Choose **Load Temporary Add-on** and select `manifest.json` in this folder.
 3. Open any YouTube video. A **🚫 Don't recommend** button appears next to Subscribe.
 
-Firefox removes a temporary add-on when it restarts. To keep it installed before it's on Firefox
-Add-ons, sign it for yourself with `npx web-ext sign --channel=unlisted` (it needs a free
-Firefox Add-ons API key), or use Firefox Developer Edition or Nightly with
-`xpinstall.signatures.required` set to `false` in `about:config`. Your list of channels is kept separately in each browser.
+Firefox removes a temporary add-on when it restarts. Your list of channels is kept separately in
+each browser.
 
 ## Usage
 
